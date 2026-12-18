@@ -45,7 +45,7 @@ under his direction.
 
 ## Quick start
 
-Requires Node ≥ 22.19 and pnpm 12.16.1 (Docker only if you want per-bot environments).
+Requires Node ≥ 22.19 (on Node 26, use 26.15.1 or newer) and pnpm 12.16.1 (Docker only if you want per-bot environments).
 
 ```sh
 pnpm install

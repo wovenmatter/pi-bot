@@ -14,6 +14,7 @@ RUN apt-get update \
       unzip zip xz-utils jq ripgrep less procps file \
  && curl -fsSL https://deb.nodesource.com/setup_26.x | bash - \
  && apt-get install -y --no-install-recommends nodejs \
+ && dpkg --compare-versions "$(node -p process.versions.node)" ge 26.15.1 \
  && rm -rf /var/lib/apt/lists/*
 
 # Playwright with Chromium (and its system libraries), usable by the non-root user.

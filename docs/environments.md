@@ -17,7 +17,7 @@ On a Mac with macOS 26 or later, `backend = "container"` runs the same image thr
 
 ## Image
 
-`packages/server/docker`: Ubuntu 26.04 with git, openssh-client, Node 26, Python 3, build tools,
+`packages/server/docker`: Ubuntu 26.04 with git, openssh-client, Node 26 (at least 26.15.1), Python 3, build tools,
 ripgrep, jq, Playwright with Chromium, and tini. It is built on first use and tagged
 `pi-bot-env:<hash of the image files>` plus `:latest`; a changed Dockerfile gives a new tag for new
 containers, while existing containers keep their image.
